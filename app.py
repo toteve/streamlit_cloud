@@ -34,7 +34,7 @@ else:
     st.sidebar.info(f"  Modo Local activo ({modelo})")
 
 # 2. Interfaz de chat estándar
-prompt = st.text_input("Escribe tu consulta para el modelo:")
+prompt = st.text_input("Escribe tu consulta (sobre Informatica e IA) para el modelo:")
 
 if prompt:
     with st.spinner("Generando respuesta..."):
@@ -59,8 +59,8 @@ if prompt:
         st.write(response.choices[0].message.content)
 
         # 2. Mostrar el modelo real que respondió (útil para openrouter/free)
-        st.caption(f"Modelo utilizado en esta respuesta: **{response.model}**")
-        st.caption(f"Modelo utilizado en esta respuesta: :blue-background[**{response.model}**]")
+        #st.caption(f"Modelo utilizado en esta respuesta: **{response.model}**")
+        #st.caption(f"Modelo utilizado en esta respuesta: :blue-background[**{response.model}**]")
         st.markdown(f"**Modelo utilizado en esta respuesta:** :blue-background[**{response.model}**]")
 
 
