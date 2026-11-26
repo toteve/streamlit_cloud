@@ -1,0 +1,7 @@
+Pregunta,Modelo,Tiempo (s),Tokens/s,Respuesta
+¿Cuántas horas dura el diplomado?,qwen2.5:3b,24.32,7.5,El diplomado tiene una duración de 120 horas cronológicas.
+¿Cuántas horas dura el diplomado?,qwen2.5:7b,51.05,3.2,El diplomado dura 120 horas cronológicas.
+¿Cuántas horas dura el diplomado?,llama3.2:3b,34.64,5.8,La respuesta es 120 horas.
+¿Cuál es el valor de la matrícula?,qwen2.5:3b,6.32,3.1,No tengo esa información.
+¿Cuál es el valor de la matrícula?,qwen2.5:7b,4.29,3.4,No tengo esa información.
+¿Cuál es el valor de la matrícula?,llama3.2:3b,2.53,5.7,No tengo esa información.
